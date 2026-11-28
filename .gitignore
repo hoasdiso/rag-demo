@@ -1,0 +1,19 @@
+# 生成的索引（首次运行会自动重建）
+index/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 模型缓存
+.cache/
+*.onnx
+
+# 日志与临时文件
+*.log
+_out.txt
+_o.txt
+_e.txt
